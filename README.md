@@ -1,10 +1,10 @@
 <div align="center">
-  <a href="https://polbots.com"><img src="https://polbots.com/opengraph-image" alt="Polymarket Bots — 151 bots compared on POLBOTS" width="100%"></a>
+  <a href="https://polbots.com"><img src="https://polbots.com/opengraph-image" alt="Polymarket Bots — 152 bots compared on POLBOTS" width="100%"></a>
 </div>
 
-# Polymarket Bots — 151 Bots Compared & Vetted (2026)
+# Polymarket Bots — 152 Bots Compared & Vetted (2026)
 
-[![Bots](https://img.shields.io/badge/bots-151-1f6feb?style=flat-square)](https://polbots.com)
+[![Bots](https://img.shields.io/badge/bots-152-1f6feb?style=flat-square)](https://polbots.com)
 [![Categories](https://img.shields.io/badge/categories-14-8957e5?style=flat-square)](#contents)
 [![Updated](https://img.shields.io/badge/updated-Nov%202026-2ea44f?style=flat-square)](https://github.com/sssobolevski/polymarket-bots/commits/main)
 [![License: CC0](https://img.shields.io/badge/license-CC0-555?style=flat-square)](LICENSE)
@@ -12,17 +12,17 @@
 
 > The big curated list of Polymarket bots — copy trading, arbitrage, market making, sniping, sports and politics bots, Telegram bots and AI agents. Every entry is vetted by hand before it is listed: we open the product, probe what is behind the marketing page, and decline landings with nothing behind them.
 
-Maintained by [POLBOTS](https://polbots.com) — screenshots come from the catalog, and each row links the bot's own site plus its `review` page with pricing, gallery and vetting notes. ⭐ marks the catalog's current Editor's Choice; `open-source` marks bots whose full source is public under an open licence ([shortlist](https://polbots.com/bots/open-source)); the bots built for the 5- and 15-minute BTC up/down markets have their own [shortlist](https://polbots.com/bots/btc-15-minute). Performance figures are whatever the author publishes and are not independently verified. Last updated Nov 23, 2026.
+Maintained by [POLBOTS](https://polbots.com) — screenshots come from the catalog, and each row links the bot's own site plus its `review` page with pricing, gallery and vetting notes. ⭐ marks the catalog's current Editor's Choice; `open-source` marks bots whose full source is public under an open licence ([shortlist](https://polbots.com/bots/open-source)); the bots built for the 5- and 15-minute BTC up/down markets have their own [shortlist](https://polbots.com/bots/btc-15-minute). Performance figures are whatever the author publishes and are not independently verified. Last updated Nov 27, 2026.
 
 <div align="center">
-  <a href="https://polbots.com/bot/bosona"><img src="https://polbots.com/bots/bosonapol.com.webp" alt="Bosona — Editor's Choice: Polymarket bot demo" width="640"></a>
-  <p>⭐ <b>Editor's Choice: <a href="https://bosonapol.com">Bosona</a></b> — Self-hosted Python bot for Polymarket's crypto Up or Down markets, sold as full source for $499 once and backed by the public Polymarket account its seller runs it on, @…<br><a href="https://polbots.com/bot/bosona"><b>Watch the demo & read the review →</b></a></p>
+  <a href="https://polbots.com/bot/copywhales"><img src="https://polbots.com/bots/copywhales.com.webp" alt="CopyWhales — Editor's Choice: Polymarket bot demo" width="640"></a>
+  <p>⭐ <b>Editor's Choice: <a href="https://copywhales.com">CopyWhales</a></b> — Web service that copies any Polymarket trader for you.<br><a href="https://polbots.com/bot/copywhales"><b>Watch the demo & read the review →</b></a></p>
 </div>
 
 ## Contents
 
 - ⚖️ [Arbitrage](#️-arbitrage) · 15
-- 👥 [Copy Trading](#-copy-trading) · 44
+- 👥 [Copy Trading](#-copy-trading) · 45
 - 🪙 [Crypto Markets](#-crypto-markets) · 24
 - 🛡️ [Hedging](#️-hedging) · 3
 - 📊 [Market Making](#-market-making) · 9
@@ -66,6 +66,7 @@ Also: 🔍 [How we vet](#how-we-vet) · 🚫 [Declined: landing-page networks](#
 
 | Preview | Bot | Review |
 |:---:|:---|:---:|
+| <a href="https://polbots.com/bot/copywhales"><img src="https://polbots.com/bots/copywhales.com.webp" alt="CopyWhales — Polymarket bot" width="130"></a> | ⭐ **[CopyWhales](https://copywhales.com)** `Editor's Choice`<br>Web service that copies any Polymarket trader for you. | [review →](https://polbots.com/bot/copywhales) |
 | <a href="https://polbots.com/bot/blockrotate"><img src="https://polbots.com/bots/blockrotate.com.webp" alt="BlockRotate — Polymarket bot" width="130"></a> | **[BlockRotate](https://blockrotate.com)**<br>Hosted copy-trading bot for Polymarket sold on speed. | [review →](https://polbots.com/bot/blockrotate) |
 | <a href="https://polbots.com/bot/cloddsbot"><img src="https://polbots.com/bots/cloddsbot.com.webp" alt="CloddsBot — Polymarket bot" width="130"></a> | **[CloddsBot](https://www.cloddsbot.com)** `open-source`<br>Open-source AI trading agent that runs on your own machine and takes orders in natural language over Telegram, Discord, WebChat and eighteen other channels. | [review →](https://polbots.com/bot/cloddsbot) |
 | <a href="https://polbots.com/bot/cohven"><img src="https://polbots.com/bots/cohven.com.webp" alt="Cohven — Polymarket bot" width="130"></a> | **[Cohven](https://cohven.com)**<br>Polymarket wallet tracker that shows positions rather than single trades. | [review →](https://polbots.com/bot/cohven) |
