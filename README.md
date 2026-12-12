@@ -12,7 +12,7 @@
 
 > The big curated list of Polymarket bots — copy trading, arbitrage, market making, sniping, sports and politics bots, Telegram bots and AI agents. Every entry is vetted by hand before it is listed: we open the product, probe what is behind the marketing page, and decline landings with nothing behind them.
 
-Maintained by [POLBOTS](https://polbots.com) — screenshots come from the catalog, and each row links the bot's own site plus its `review` page with pricing, gallery and vetting notes. ⭐ marks the catalog's current Editor's Choice; `open-source` marks bots whose full source is public under an open licence ([shortlist](https://polbots.com/bots/open-source)); the bots built for the 5- and 15-minute BTC up/down markets have their own [shortlist](https://polbots.com/bots/btc-15-minute). Performance figures are whatever the author publishes and are not independently verified. Last updated Dec 8, 2026.
+Maintained by [POLBOTS](https://polbots.com) — screenshots come from the catalog, and each row links the bot's own site plus its `review` page with pricing, gallery and vetting notes. ⭐ marks the catalog's current Editor's Choice; `open-source` marks bots whose full source is public under an open licence ([shortlist](https://polbots.com/bots/open-source)); the bots built for the 5- and 15-minute BTC up/down markets have their own [shortlist](https://polbots.com/bots/btc-15-minute). Performance figures are whatever the author publishes and are not independently verified. Last updated Dec 12, 2026.
 
 <div align="center">
   <a href="https://polbots.com/bot/copywhales"><img src="https://polbots.com/bots/copywhales.com.webp" alt="CopyWhales — Editor's Choice: Polymarket bot demo" width="640"></a>
@@ -40,7 +40,7 @@ Also: 🔍 [How we vet](#how-we-vet) · 🚫 [Declined: landing-page networks](#
 
 ## ⚖️ Arbitrage
 
-*Bots that exploit price differences between correlated or mispriced markets, closing the spread for low-risk profit.*
+*Bots and scanners that compare opposite outcomes, prices across exchanges and the cost of filling both sides.*
 
 | Preview | Bot | Review |
 |:---:|:---|:---:|
@@ -62,7 +62,7 @@ Also: 🔍 [How we vet](#how-we-vet) · 🚫 [Declined: landing-page networks](#
 
 ## 👥 Copy Trading
 
-*Bots that mirror the positions of proven profitable wallets with your own sizing and risk limits.*
+*Bots that mirror Polymarket wallets, trading apps with copy controls and tools for checking a trader’s record.*
 
 | Preview | Bot | Review |
 |:---:|:---|:---:|
@@ -156,7 +156,7 @@ Also: 🔍 [How we vet](#how-we-vet) · 🚫 [Declined: landing-page networks](#
 
 ## 📊 Market Making
 
-*Liquidity-providing bots that quote both sides of a market and earn the spread while staying delta-neutral.*
+*Bots that maintain quotes on Polymarket, plus tools for measuring liquidity, inventory and rewards.*
 
 | Preview | Bot | Review |
 |:---:|:---|:---:|
@@ -290,7 +290,7 @@ Also: 🔍 [How we vet](#how-we-vet) · 🚫 [Declined: landing-page networks](#
 
 ## ⚡ Scalping
 
-*High-frequency bots that harvest tiny, repeated edges on liquid markets.*
+*Short-term trading bots, order ladders and scanners for comparing entry and exit prices on Polymarket.*
 
 | Preview | Bot | Review |
 |:---:|:---|:---:|
@@ -325,7 +325,7 @@ Also: 🔍 [How we vet](#how-we-vet) · 🚫 [Declined: landing-page networks](#
 
 ## 🎯 Sniping
 
-*Latency-optimized bots that grab mispriced orders the instant they appear.*
+*Bots and alerts triggered by a closing crypto window, a price change, a new market or a word in a broadcast.*
 
 | Preview | Bot | Review |
 |:---:|:---|:---:|
