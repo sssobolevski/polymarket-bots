@@ -1,10 +1,10 @@
 <div align="center">
-  <a href="https://polbots.com"><img src="https://polbots.com/opengraph-image" alt="Polymarket Bots — 154 bots compared on POLBOTS" width="100%"></a>
+  <a href="https://polbots.com"><img src="https://polbots.com/opengraph-image" alt="Polymarket Bots — 155 bots compared on POLBOTS" width="100%"></a>
 </div>
 
-# Polymarket Bots — 154 Bots Compared & Vetted (2026)
+# Polymarket Bots — 155 Bots Compared & Vetted (2026)
 
-[![Bots](https://img.shields.io/badge/bots-154-1f6feb?style=flat-square)](https://polbots.com)
+[![Bots](https://img.shields.io/badge/bots-155-1f6feb?style=flat-square)](https://polbots.com)
 [![Categories](https://img.shields.io/badge/categories-14-8957e5?style=flat-square)](#contents)
 [![Updated](https://img.shields.io/badge/updated-Dec%202026-2ea44f?style=flat-square)](https://github.com/sssobolevski/polymarket-bots/commits/main)
 [![License: CC0](https://img.shields.io/badge/license-CC0-555?style=flat-square)](LICENSE)
@@ -32,8 +32,8 @@ Maintained by [POLBOTS](https://polbots.com) — screenshots come from the catal
 - ⚡ [Scalping](#-scalping) · 6
 - 📰 [Sentiment / News](#-sentiment--news) · 15
 - 🎯 [Sniping](#-sniping) · 4
-- 🏆 [Sports Trading](#-sports-trading) · 8
-- ✈️ [Telegram](#️-telegram) · 25
+- 🏆 [Sports Trading](#-sports-trading) · 9
+- ✈️ [Telegram](#️-telegram) · 26
 - 🌦️ [Weather Markets](#️-weather-markets) · 4
 
 Also: 🔍 [How we vet](#how-we-vet) · 🚫 [Declined: landing-page networks](#declined-landing-page-networks) · 🤝 [Contributing](#contributing)
@@ -349,6 +349,7 @@ Also: 🔍 [How we vet](#how-we-vet) · 🚫 [Declined: landing-page networks](#
 | <a href="https://polbots.com/bot/predicts-guru"><img src="https://polbots.com/bots/predicts.guru.webp" alt="Predicts.guru — Polymarket bot" width="130"></a> | **[Predicts.guru](https://www.predicts.guru)**<br>Free Polymarket analytics site built around a wallet checker. | [review →](https://polbots.com/bot/predicts-guru) |
 | <a href="https://polbots.com/bot/prognosx"><img src="https://polbots.com/bots/prognosx.com.webp" alt="PrognosX — Polymarket bot" width="130"></a> | **[PrognosX](https://prognosx.com)**<br>Sports-only Polymarket whale tracker shown like a sportsbook, with decimal odds, handicaps and totals. | [review →](https://polbots.com/bot/prognosx) |
 | <a href="https://polbots.com/bot/pulse-market"><img src="https://polbots.com/bots/pulsemarket.trade.webp" alt="Pulse Market — Polymarket bot" width="130"></a> | **[Pulse Market](https://pulsemarket.trade/en)**<br>Web terminal for Polymarket's own markets and order books, built around the way in and the record after rather than any strategy: sign in with an email code or Google, fund a Polygon trading account with USDC or USDT from six networks from… | [review →](https://polbots.com/bot/pulse-market) |
+| <a href="https://polbots.com/bot/whale-tracker"><img src="https://polbots.com/bots/whale-tracker.webp" alt="Whale Tracker — Polymarket bot" width="130"></a> | **[Whale Tracker](https://t.me/whaletrackerexqbot?start=polbots)**<br>Telegram bot that watches public Polymarket trades and messages you when a large one lands, with the market, outcome, price, amount and the wallet behind it. | [review →](https://polbots.com/bot/whale-tracker) |
 
 ## ✈️ Telegram
 
@@ -381,6 +382,7 @@ Also: 🔍 [How we vet](#how-we-vet) · 🚫 [Declined: landing-page networks](#
 | <a href="https://polbots.com/bot/prognosx"><img src="https://polbots.com/bots/prognosx.com.webp" alt="PrognosX — Polymarket bot" width="130"></a> | **[PrognosX](https://prognosx.com)**<br>Sports-only Polymarket whale tracker shown like a sportsbook, with decimal odds, handicaps and totals. | [review →](https://polbots.com/bot/prognosx) |
 | <a href="https://polbots.com/bot/trueodds"><img src="https://polbots.com/bots/trueodds.win.webp" alt="TrueOdds — Polymarket bot" width="130"></a> | **[TrueOdds](https://www.trueodds.win)**<br>Polymarket signal and research site sold as one $29-a-month subscription. | [review →](https://polbots.com/bot/trueodds) |
 | <a href="https://polbots.com/bot/virae-ai"><img src="https://polbots.com/bots/virae.ai.webp" alt="Virae AI — Polymarket bot" width="130"></a> | **[Virae AI](https://www.virae.ai/)**<br>AI trading terminal for Polymarket, in private beta: market discovery with live trending topics and order-book prices, a whale leaderboard ranking tracked wallets by PnL, volume, win rate and Sharpe with one-click copy tasks, and seven tra… | [review →](https://polbots.com/bot/virae-ai) |
+| <a href="https://polbots.com/bot/whale-tracker"><img src="https://polbots.com/bots/whale-tracker.webp" alt="Whale Tracker — Polymarket bot" width="130"></a> | **[Whale Tracker](https://t.me/whaletrackerexqbot?start=polbots)**<br>Telegram bot that watches public Polymarket trades and messages you when a large one lands, with the market, outcome, price, amount and the wallet behind it. | [review →](https://polbots.com/bot/whale-tracker) |
 
 ## 🌦️ Weather Markets
 
