@@ -1,10 +1,10 @@
 <div align="center">
-  <a href="https://polbots.com"><img src="https://polbots.com/opengraph-image" alt="Polymarket Bots — 153 bots compared on POLBOTS" width="100%"></a>
+  <a href="https://polbots.com"><img src="https://polbots.com/opengraph-image" alt="Polymarket Bots — 154 bots compared on POLBOTS" width="100%"></a>
 </div>
 
-# Polymarket Bots — 153 Bots Compared & Vetted (2026)
+# Polymarket Bots — 154 Bots Compared & Vetted (2026)
 
-[![Bots](https://img.shields.io/badge/bots-153-1f6feb?style=flat-square)](https://polbots.com)
+[![Bots](https://img.shields.io/badge/bots-154-1f6feb?style=flat-square)](https://polbots.com)
 [![Categories](https://img.shields.io/badge/categories-14-8957e5?style=flat-square)](#contents)
 [![Updated](https://img.shields.io/badge/updated-Dec%202026-2ea44f?style=flat-square)](https://github.com/sssobolevski/polymarket-bots/commits/main)
 [![License: CC0](https://img.shields.io/badge/license-CC0-555?style=flat-square)](LICENSE)
@@ -12,7 +12,7 @@
 
 > The big curated list of Polymarket bots — copy trading, arbitrage, market making, sniping, sports and politics bots, Telegram bots and AI agents. Every entry is vetted by hand before it is listed: we open the product, probe what is behind the marketing page, and decline landings with nothing behind them.
 
-Maintained by [POLBOTS](https://polbots.com) — screenshots come from the catalog, and each row links the bot's own site plus its `review` page with pricing, gallery and vetting notes. ⭐ marks the catalog's current Editor's Choice; `open-source` marks bots whose full source is public under an open licence ([shortlist](https://polbots.com/bots/open-source)); the bots built for the 5- and 15-minute BTC up/down markets have their own [shortlist](https://polbots.com/bots/btc-15-minute). Performance figures are whatever the author publishes and are not independently verified. Last updated Dec 12, 2026.
+Maintained by [POLBOTS](https://polbots.com) — screenshots come from the catalog, and each row links the bot's own site plus its `review` page with pricing, gallery and vetting notes. ⭐ marks the catalog's current Editor's Choice; `open-source` marks bots whose full source is public under an open licence ([shortlist](https://polbots.com/bots/open-source)); the bots built for the 5- and 15-minute BTC up/down markets have their own [shortlist](https://polbots.com/bots/btc-15-minute). Performance figures are whatever the author publishes and are not independently verified. Last updated Dec 15, 2026.
 
 <div align="center">
   <a href="https://polbots.com/bot/copywhales"><img src="https://polbots.com/bots/copywhales.com.webp" alt="CopyWhales — Editor's Choice: Polymarket bot demo" width="640"></a>
@@ -22,7 +22,7 @@ Maintained by [POLBOTS](https://polbots.com) — screenshots come from the catal
 ## Contents
 
 - ⚖️ [Arbitrage](#️-arbitrage) · 15
-- 👥 [Copy Trading](#-copy-trading) · 45
+- 👥 [Copy Trading](#-copy-trading) · 46
 - 🪙 [Crypto Markets](#-crypto-markets) · 25
 - 🛡️ [Hedging](#️-hedging) · 3
 - 📊 [Market Making](#-market-making) · 9
@@ -107,6 +107,7 @@ Also: 🔍 [How we vet](#how-we-vet) · 🚫 [Declined: landing-page networks](#
 | <a href="https://polbots.com/bot/prognosx"><img src="https://polbots.com/bots/prognosx.com.webp" alt="PrognosX — Polymarket bot" width="130"></a> | **[PrognosX](https://prognosx.com)**<br>Sports-only Polymarket whale tracker shown like a sportsbook, with decimal odds, handicaps and totals. | [review →](https://polbots.com/bot/prognosx) |
 | <a href="https://polbots.com/bot/ratio"><img src="https://polbots.com/bots/ratio.you.webp" alt="Ratio — Polymarket bot" width="130"></a> | **[Ratio](https://ratio.you)**<br>Social prediction-market app for iOS and Android built around copying Polymarket traders. | [review →](https://polbots.com/bot/ratio) |
 | <a href="https://polbots.com/bot/shadow-markets"><img src="https://polbots.com/bots/shadowmarkets.webp" alt="Shadow Markets — Polymarket bot" width="130"></a> | **[Shadow Markets](https://www.shadowmarkets.app)**<br>Copy-trading platform for prediction markets across Polymarket and Kalshi. | [review →](https://polbots.com/bot/shadow-markets) |
+| <a href="https://polbots.com/bot/tandem"><img src="https://polbots.com/bots/tandem.markets.webp" alt="Tandem — Polymarket bot" width="130"></a> | **[Tandem](https://tandem.markets)**<br>Hosted Polymarket copy-trading service built around its own leaderboard. | [review →](https://polbots.com/bot/tandem) |
 | <a href="https://polbots.com/bot/trueodds"><img src="https://polbots.com/bots/trueodds.win.webp" alt="TrueOdds — Polymarket bot" width="130"></a> | **[TrueOdds](https://www.trueodds.win)**<br>Polymarket signal and research site sold as one $29-a-month subscription. | [review →](https://polbots.com/bot/trueodds) |
 | <a href="https://polbots.com/bot/virae-ai"><img src="https://polbots.com/bots/virae.ai.webp" alt="Virae AI — Polymarket bot" width="130"></a> | **[Virae AI](https://www.virae.ai/)**<br>AI trading terminal for Polymarket, in private beta: market discovery with live trending topics and order-book prices, a whale leaderboard ranking tracked wallets by PnL, volume, win rate and Sharpe with one-click copy tasks, and seven tra… | [review →](https://polbots.com/bot/virae-ai) |
 | <a href="https://polbots.com/bot/whalesight"><img src="https://polbots.com/bots/whalesight.webp" alt="Whalesight — Polymarket bot" width="130"></a> | **[Whalesight](https://whalesight.xyz)**<br>Real-time whale-tracking intelligence for Polymarket. | [review →](https://polbots.com/bot/whalesight) |
