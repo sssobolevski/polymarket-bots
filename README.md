@@ -1,10 +1,10 @@
 <div align="center">
-  <a href="https://polbots.com"><img src="https://polbots.com/opengraph-image" alt="Polymarket Bots — 159 bots compared on POLBOTS" width="100%"></a>
+  <a href="https://polbots.com"><img src="https://polbots.com/opengraph-image" alt="Polymarket Bots — 158 bots compared on POLBOTS" width="100%"></a>
 </div>
 
-# Polymarket Bots — 159 Bots Compared & Vetted (2026)
+# Polymarket Bots — 158 Bots Compared & Vetted (2026)
 
-[![Bots](https://img.shields.io/badge/bots-159-1f6feb?style=flat-square)](https://polbots.com)
+[![Bots](https://img.shields.io/badge/bots-158-1f6feb?style=flat-square)](https://polbots.com)
 [![Categories](https://img.shields.io/badge/categories-14-8957e5?style=flat-square)](#contents)
 [![Updated](https://img.shields.io/badge/updated-Dec%202026-2ea44f?style=flat-square)](https://github.com/sssobolevski/polymarket-bots/commits/main)
 [![License: CC0](https://img.shields.io/badge/license-CC0-555?style=flat-square)](LICENSE)
@@ -12,7 +12,7 @@
 
 > The big curated list of Polymarket bots — copy trading, arbitrage, market making, sniping, sports and politics bots, Telegram bots and AI agents. Every entry is vetted by hand before it is listed: we open the product, probe what is behind the marketing page, and decline landings with nothing behind them.
 
-Maintained by [POLBOTS](https://polbots.com) — screenshots come from the catalog, and each row links the bot's own site plus its `review` page with pricing, gallery and vetting notes. ⭐ marks the catalog's current Editor's Choice; `open-source` marks bots whose full source is public under an open licence ([shortlist](https://polbots.com/bots/open-source)); the bots built for the 5- and 15-minute BTC up/down markets have their own [shortlist](https://polbots.com/bots/btc-15-minute). Performance figures are whatever the author publishes and are not independently verified. Last updated Dec 21, 2026.
+Maintained by [POLBOTS](https://polbots.com) — screenshots come from the catalog, and each row links the bot's own site plus its `review` page with pricing, gallery and vetting notes. ⭐ marks the catalog's current Editor's Choice; `open-source` marks bots whose full source is public under an open licence ([shortlist](https://polbots.com/bots/open-source)); the bots built for the 5- and 15-minute BTC up/down markets have their own [shortlist](https://polbots.com/bots/btc-15-minute). Performance figures are whatever the author publishes and are not independently verified. Last updated Dec 22, 2026.
 
 <div align="center">
   <a href="https://polbots.com/bot/mo-money"><img src="https://polbots.com/bots/mo-moneyy.com.webp" alt="mo-money — Editor's Choice: Polymarket bot demo" width="640"></a>
@@ -23,7 +23,7 @@ Maintained by [POLBOTS](https://polbots.com) — screenshots come from the catal
 
 - ⚖️ [Arbitrage](#️-arbitrage) · 15
 - 👥 [Copy Trading](#-copy-trading) · 48
-- 🪙 [Crypto Markets](#-crypto-markets) · 27
+- 🪙 [Crypto Markets](#-crypto-markets) · 26
 - 🛡️ [Hedging](#️-hedging) · 3
 - 📊 [Market Making](#-market-making) · 9
 - 🚀 [Momentum](#-momentum) · 7
@@ -126,7 +126,6 @@ Also: 🔍 [How we vet](#how-we-vet) · 🚫 [Declined: landing-page networks](#
 | <a href="https://polbots.com/bot/polymtradebot"><img src="https://polbots.com/bots/polymtradebot.webp" alt="PolymTradeBot — Polymarket bot" width="130"></a> | ⭐ **[PolymTradeBot](https://polymtradebot.com)** `Editor's Choice`<br>Automated Python bot for Polymarket's 5- and 15-minute Bitcoin & Ethereum up/down markets. | [review →](https://polbots.com/bot/polymtradebot) |
 | <a href="https://polbots.com/bot/bluebirds"><img src="https://polbots.com/bots/bluebirdspol.com.webp" alt="blue.birds — Polymarket bot" width="130"></a> | **[blue.birds](https://bluebirdspol.com)**<br>Self-hosted Python bot for Polymarket's 5- and 15-minute crypto Up or Down windows, sold as full source for $499 once and backed by the public Polymarket account its seller runs it on, @blue.birds. | [review →](https://polbots.com/bot/bluebirds) |
 | <a href="https://polbots.com/bot/bobot"><img src="https://polbots.com/bots/bobot.live.webp" alt="Bobot — Polymarket bot" width="130"></a> | **[Bobot](https://bobot.live)**<br>Polymarket trading bot focused on signal quality. | [review →](https://polbots.com/bot/bobot) |
-| — | **[BTC 15-Min Bot](https://github.com/aulekator/Polymarket-BTC-15-Minute-Trading-Bot)** `open-source`<br>Open-source Python bot for Polymarket's 15-minute Bitcoin up/down markets. | [review →](https://polbots.com/bot/polymarket-btc-15-minute-bot) |
 | <a href="https://polbots.com/bot/cloddsbot"><img src="https://polbots.com/bots/cloddsbot.com.webp" alt="CloddsBot — Polymarket bot" width="130"></a> | **[CloddsBot](https://www.cloddsbot.com)** `open-source`<br>Open-source AI trading agent that runs on your own machine and takes orders in natural language over Telegram, Discord, WebChat and eighteen other channels. | [review →](https://polbots.com/bot/cloddsbot) |
 | <a href="https://polbots.com/bot/goodfallen"><img src="https://polbots.com/bots/goodfallen.com.webp" alt="GoodFallen — Polymarket bot" width="130"></a> | **[GoodFallen](https://goodfallen.com)**<br>Self-hosted Python bot for Polymarket's 5- and 15-minute crypto Up or Down windows, sold as full source for $399 once and backed by the public Polymarket account its seller runs it on, @GoodFallen. | [review →](https://polbots.com/bot/goodfallen) |
 | <a href="https://polbots.com/bot/gravia"><img src="https://polbots.com/bots/gravia.trade.webp" alt="Gravia — Polymarket bot" width="130"></a> | **[Gravia](https://gravia.trade)**<br>Polymarket trading terminal with a copy-trading service built in. | [review →](https://polbots.com/bot/gravia) |
@@ -182,7 +181,7 @@ Also: 🔍 [How we vet](#how-we-vet) · 🚫 [Declined: landing-page networks](#
 | Preview | Bot | Review |
 |:---:|:---|:---:|
 | <a href="https://polbots.com/bot/antflow"><img src="https://polbots.com/bots/antflow.webp" alt="Antflow — Polymarket bot" width="130"></a> | **[Antflow](https://antflow.live)**<br>Autonomous trading bot for Polymarket. | [review →](https://polbots.com/bot/antflow) |
-| — | **[Polymarket Agents](https://github.com/Polymarket/agents)** `open-source`<br>Official open-source framework from Polymarket for building AI agents that trade autonomously. | [review →](https://polbots.com/bot/polymarket-agents) |
+| — | **[Polymarket Agents](https://github.com/Polymarket/agents)** `open-source`<br>Official open-source framework from Polymarket for building AI agents that trade autonomously, now archived: the last commit is from Nov 5, 2024, and it needs porting to a current Polymarket client before it can place an order. | [review →](https://polbots.com/bot/polymarket-agents) |
 | <a href="https://polbots.com/bot/polymarket-up-down-trading-algorithms"><img src="https://polbots.com/bots/polymarket-algos.webp" alt="Polymarket Algos — Polymarket bot" width="130"></a> | **[Polymarket Algos](https://github.com/govinterset-dotcom/polymarket-algos)**<br>Three self-hosted Python bots for Polymarket's Bitcoin Up or Down markets, published with full source on GitHub. | [review →](https://polbots.com/bot/polymarket-up-down-trading-algorithms) |
 | <a href="https://polbots.com/bot/polymarketalpha"><img src="https://polbots.com/bots/polymarketalpha.webp" alt="PolymarketAlpha — Polymarket bot" width="130"></a> | **[PolymarketAlpha](https://www.polymarketalpha.space/)**<br>Autonomous AI agents that scan, analyze and execute on Polymarket across sports, crypto (5m, 15m, 1h) and weather markets — no manual intervention. | [review →](https://polbots.com/bot/polymarketalpha) |
 | <a href="https://polbots.com/bot/polysigma"><img src="https://polbots.com/bots/polysigma.webp" alt="PolySigma — Polymarket bot" width="130"></a> | **[PolySigma](https://polysigma.io)**<br>Premium strategy course and live signals terminal for Polymarket's BTC 15-minute markets. | [review →](https://polbots.com/bot/polysigma) |
@@ -290,7 +289,7 @@ Also: 🔍 [How we vet](#how-we-vet) · 🚫 [Declined: landing-page networks](#
 | Preview | Bot | Review |
 |:---:|:---|:---:|
 | <a href="https://polbots.com/bot/almanac"><img src="https://polbots.com/bots/almanac.market.webp" alt="Almanac — Polymarket bot" width="130"></a> | **[Almanac](https://almanac.market)**<br>Prediction market that pays for being right early. | [review →](https://polbots.com/bot/almanac) |
-| — | **[Polymarket Agents](https://github.com/Polymarket/agents)** `open-source`<br>Official open-source framework from Polymarket for building AI agents that trade autonomously. | [review →](https://polbots.com/bot/polymarket-agents) |
+| — | **[Polymarket Agents](https://github.com/Polymarket/agents)** `open-source`<br>Official open-source framework from Polymarket for building AI agents that trade autonomously, now archived: the last commit is from Nov 5, 2024, and it needs porting to a current Polymarket client before it can place an order. | [review →](https://polbots.com/bot/polymarket-agents) |
 | <a href="https://polbots.com/bot/polymtrade"><img src="https://polbots.com/bots/polym.trade.webp" alt="Polymtrade — Polymarket bot" width="130"></a> | **[Polymtrade](https://polym.trade)**<br>Dedicated trading terminal for Polymarket. | [review →](https://polbots.com/bot/polymtrade) |
 | <a href="https://polbots.com/bot/sonist"><img src="https://polbots.com/bots/sonist.tech.webp" alt="Sonist — Polymarket bot" width="130"></a> | **[Sonist](https://sonist.tech)**<br>Mention-market trading software that listens to a live broadcast and buys the contract the moment a tracked word is said. | [review →](https://polbots.com/bot/sonist) |
 | <a href="https://polbots.com/bot/speechterminal"><img src="https://polbots.com/bots/speechterminal.webp" alt="SpeechTerminal — Polymarket bot" width="130"></a> | **[SpeechTerminal](https://speechterminal.com)**<br>Transcript search built for mention markets — the ones asking how many times a speaker will say a given word. | [review →](https://polbots.com/bot/speechterminal) |
@@ -322,7 +321,7 @@ Also: 🔍 [How we vet](#how-we-vet) · 🚫 [Declined: landing-page networks](#
 | <a href="https://polbots.com/bot/oracle-markets"><img src="https://polbots.com/bots/oraclemarkets.webp" alt="Oracle Markets — Polymarket bot" width="130"></a> | **[Oracle Markets](https://oraclemarkets.io)** `open-source`<br>Open-source AI forecasting platform. | [review →](https://polbots.com/bot/oracle-markets) |
 | <a href="https://polbots.com/bot/pillarlab"><img src="https://polbots.com/bots/pillarlabai.webp" alt="PillarLab — Polymarket bot" width="130"></a> | **[PillarLab](https://pillarlabai.com)**<br>AI market analyzer for Kalshi and Polymarket. | [review →](https://polbots.com/bot/pillarlab) |
 | <a href="https://polbots.com/bot/pizzint"><img src="https://polbots.com/bots/pizzint.watch.webp" alt="PizzINT — Polymarket bot" width="130"></a> | **[PizzINT](https://www.pizzint.watch)**<br>OSINT intelligence dashboard for geopolitical prediction markets. | [review →](https://polbots.com/bot/pizzint) |
-| — | **[Polymarket Agents](https://github.com/Polymarket/agents)** `open-source`<br>Official open-source framework from Polymarket for building AI agents that trade autonomously. | [review →](https://polbots.com/bot/polymarket-agents) |
+| — | **[Polymarket Agents](https://github.com/Polymarket/agents)** `open-source`<br>Official open-source framework from Polymarket for building AI agents that trade autonomously, now archived: the last commit is from Nov 5, 2024, and it needs porting to a current Polymarket client before it can place an order. | [review →](https://polbots.com/bot/polymarket-agents) |
 | <a href="https://polbots.com/bot/polymarketalpha"><img src="https://polbots.com/bots/polymarketalpha.webp" alt="PolymarketAlpha — Polymarket bot" width="130"></a> | **[PolymarketAlpha](https://www.polymarketalpha.space/)**<br>Autonomous AI agents that scan, analyze and execute on Polymarket across sports, crypto (5m, 15m, 1h) and weather markets — no manual intervention. | [review →](https://polbots.com/bot/polymarketalpha) |
 | <a href="https://polbots.com/bot/polypick"><img src="https://polbots.com/bots/polypick.app.webp" alt="Polypick — Polymarket bot" width="130"></a> | **[Polypick](https://polypick.app)**<br>AI edge-finder for prediction markets. | [review →](https://polbots.com/bot/polypick) |
 | <a href="https://polbots.com/bot/polythia"><img src="https://polbots.com/bots/polythia.net.webp" alt="Polythia — Polymarket bot" width="130"></a> | **[Polythia](https://polythia.net/)**<br>Read-only Polymarket research workspace built from public data. | [review →](https://polbots.com/bot/polythia) |
